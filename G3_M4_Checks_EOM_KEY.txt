@@ -1,0 +1,31 @@
+GRADE 3 MODULE 4 — TOPIC A CHECK, TOPIC B CHECK, END-OF-MODULE: ANSWER KEY
+(Helper = same picture/steps, all choices in the computer's order.  Simplified = 2 choices, partly filled frames.)
+
+TOPIC A PROGRESS CHECK (computer)
+ 1. 36 ÷ 4 = 9 tiles in each row.            Helper: 1st (9)        Simplified: A (9)
+ 2. Floor is 7 across × 9 rows: 9 × 7 = 63.  Helper: 3rd (63 sq ft) Simplified: A (63)
+ 3. Rug A 6 × 3 = 18   Rug B 6 × 2 = 12   Rug C 3 × 5 = 15   Rug D 4 × 4 = 16   (14 and 20 are not used)
+ 4. 24 square inches:  2nd (6 across, 4 rows: 4 × 6 = 24) and 4th (8 across, 3 rows: 3 × 8 = 24)
+       others: 1st 3 × 7 = 21, 3rd 4 × 7 = 28, 5th 6 × 6 = 36
+    Simplified: A 4 × 6 = 24 YES,  B 3 × 7 = 21 NO,  C 3 × 8 = 24 YES
+
+TOPIC B PROGRESS CHECK (computer)
+ 1. 4 × 9 = 36,  4 × 6 = 24,  36 + 24 = 60.              Helper: 4th (60)   Simplified: A
+ 2. 5 × 8 = 40,  3 × 8 = 24,  40 + 24 = 64.              Helper: 1st (64)   Simplified: A
+ 3. Hallway 4 × 10 = 40, rug 2 × 8 = 16, 40 − 16 = 24.   Helper: 3rd (24)   Simplified: A
+ 4. Top 5 × 7 = 35 (11 − 4 = 7),  bottom 9 × 4 = 36 (5 + 4 = 9),  35 + 36 = 71.
+                                                          Helper: 2nd (71)   Simplified: A
+
+END-OF-MODULE ASSESSMENT (paper — helper keeps the book's letters)
+ 1. Jasmine's array. Her squares have no gaps and no overlaps (Roland's have gaps).
+    4 rows × 6 = 24 square units.                         Simplified: A
+ 2. 5 rows × 8 = 40 square inches.                         Helper: C          Simplified: B (40)
+ 3. Left 5 × 7 = 35.  Right 4 × 5 = 20 and 3 × 5 = 15; 20 + 15 = 35.  Sarah is correct.
+                                                          Simplified: A
+ 4. House A: 12 × 3 = 36, 6 × 3 = 18, 12 × 4 = 48 → 36 + 18 + 48 = 102 sq m
+    House B: 3 × 10 = 30, 6 × 7 = 42, 3 × 4 = 12 → 30 + 42 + 12 = 84 sq m
+    House A has the greater area, by 18 square meters.     Simplified: A
+ 5. Left room 8 × 7 = 56,  right room 5 × 6 = 30,  56 + 30 = 86 square feet.
+ 6. F does NOT work: 2 × 10 = 20.  (G 2 × 12 = 24, H 3 × 8 = 24, J 4 × 6 = 24)
+                                                          Helper: F          Simplified: F
+ 7. 9 × 10 = 90, 9 × 5 = 45, 90 + 45 = 135 square feet.    Helper: C          Simplified: A (135)

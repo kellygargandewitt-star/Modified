@@ -17,12 +17,14 @@ class T:
     title = ""
     foot = ""
     simp = False
+    unit = "3 • 3"
+    mod = "Module 3"
     paper = False      # paper test: helper keeps the book's letters instead of 1st-4th
 
 
 def start(c):
     suffix = " (Simplified)" if T.simp else (" (Helper)" if T.paper else " (Computer Helper)")
-    return header(c, T.title, suffix=suffix, unit="3 • 3") - 44
+    return header(c, T.title, suffix=suffix, unit=T.unit) - 44
 
 
 def foot(c, n):
@@ -166,7 +168,7 @@ def build(spec, pages, paper=False):
     T.paper = paper
     for simp, suffix in ((False, "Helper"), (True, "Simplified")):
         T.simp = simp
-        main(f"{spec[2]}_{suffix}.pdf", pages, f"Grade 3 Module 3 {spec[0]} – {suffix}")
+        main(f"{spec[2]}_{suffix}.pdf", pages, f"Grade 3 {T.mod} {spec[0]} – {suffix}")
 
 
 __all__ = ["T", "start", "foot", "qtext", "do_this", "pick", "yes_no", "fill", "lines", "jump_line", "strips",
