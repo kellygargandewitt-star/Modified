@@ -24,3 +24,15 @@ For each test or check the teacher sends, make:
 2. **Simplified paper test.** For students needing more support, on paper only. 2 choices, one line of words, partly filled pictures.
 3. **Answer key** for both.
 The 3-choice Modified paper test is made only if asked.
+
+## Module 4 lesson plan (from teacher)
+- **Modified:** same as before. Book numbers, every problem, original page numbers, number sentences set up, strip diagrams and visuals.
+- **Simplified:** follows what the class is doing, so students can write along. Use more visuals and the readiness TEKS.
+- **Simplified exit tickets:** scale back down. Each ticket has:
+  1. **1 short lesson problem** that matches the lesson.
+  2. **Skill Check of 6 problems** for the IEP goals: 2 add with regrouping, 2 subtract with regrouping (3-digit), 1 ×, 1 ÷.
+     Every problem has a visual setup: a place-value column frame with regroup boxes, and an array or equal groups for × and ÷.
+  3. **Score box:** "___ / 6 correct = ___%". The goal is 60%.
+- IEP goals:
+  - Solve at least 5 computation problems (+, −, ×, ÷) with visual supports at 60% or better, across 3 consecutive probes.
+  - The same goal for adding and subtracting with regrouping.
