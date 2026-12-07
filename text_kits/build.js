@@ -4,7 +4,7 @@ const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const path = require('path'), fs = require('fs');
 const D = __dirname;
-const KITS = { little_league: 'Little_League_Champs' };
+const KITS = { little_league: 'Little_League_Champs', christmas: 'Christmas_Around_the_World' };
 const wanted = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(KITS);
 
 (async () => {
@@ -23,17 +23,18 @@ const wanted = process.argv.slice(2).length ? process.argv.slice(2) : Object.key
     const full = path.join(out, `${name}_Home_Packet.pdf`);
     await p.pdf({ path: full, format: 'Letter', printBackground: true, preferCSSPageSize: true });
     await p.close();
-    // Sheets: 1 letter, 2 plan, 3 warm-up, 4 ★, 5 ★★, 6-7 ★★★ cued, 8 ★★★ plain, 9 questions, 10 log, 11 cards
+    // Sheets: 1 letter, 2 plan, 3 warm-up, 4 ★, 5 ★★, 6(-7) ★★★ cued, then ★★★ plain, questions, log, cards (last)
     execFileSync('python3', ['-c', `
 import pypdf, os
 src, o, n = ${JSON.stringify(full)}, ${JSON.stringify(out)}, ${JSON.stringify(name)}
 r = pypdf.PdfReader(src)
+N = len(r.pages)
 def save(pages, f):
     w = pypdf.PdfWriter()
     for i in pages: w.add_page(r.pages[i-1])
     w.write(os.path.join(o, f))
-save([4,5,6,7,8,9], n + '_Passages_and_Questions.pdf')
-save([3,11], n + '_WarmUp_and_Power_Cards.pdf')
+save(range(4, N-1), n + '_Passages_and_Questions.pdf')
+save([3, N], n + '_WarmUp_and_Power_Cards.pdf')
 `]);
     console.log('built', key);
   }

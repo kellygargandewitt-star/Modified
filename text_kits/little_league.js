@@ -111,6 +111,7 @@ const STORY = {
     intro: 'This week we are reading <b>Little League Champs</b>, a news article about a baseball team that wins a big game.',
     cvcEx: 'bat',
     boxName: 'Baseball Words & Sayings',
+    kind: 'article',
     bonus: 'Read the plain ★★★ article out loud like a sports reporter on the news!',
   },
 };

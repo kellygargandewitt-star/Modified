@@ -57,7 +57,7 @@ const cleanText = s => s.replace(/\s\/\/?(?=\s|$)/g, '');
 
 function sheet(cls = ''){ const d = document.createElement('div'); d.className = 'sheet ' + cls; document.getElementById('book').appendChild(d); return d; }
 function header(title, stars = '', right = 'Name: ______________________'){
-  return `<header><h1>${title}${stars ? ` <span class="stars">${stars}</span>` : ''}</h1><div class="name">${right}</div></header>`;
+  return `<header><h1${title.replace(/<[^>]*>/g, '').length + stars.length > 24 ? ' class="long"' : ''}>${title}${stars ? ` <span class="stars">${stars}</span>` : ''}</h1><div class="name">${right}</div></header>`;
 }
 const tracker = () => `<div class="track"><b>1-Minute Reads:</b> Try 1 <span></span> Try 2 <span></span> Try 3 <span></span> <i>words correct</i></div>`;
 
@@ -73,7 +73,7 @@ function renderAll(ST){
     <table class="lv">
       <tr><td><b>★</b></td><td>Short, easy version. <span class="cvc">Underlined</span> words are short-vowel words to sound out (like <span class="cvc">${ST.home.cvcEx}</span>). <span class="hw">Boxed</span> words are heart words: they don’t follow the rules, so we know them by heart (like <span class="hw">said</span>).</td></tr>
       <tr><td><b>★★</b></td><td>Longer version. Only the heart words are boxed.</td></tr>
-      <tr><td><b>★★★</b></td><td>The real grade-level article. First with <b>/</b> marks that show where to pause, then plain, the way it looks in the book.</td></tr>
+      <tr><td><b>★★★</b></td><td>The real grade-level ${ST.home.kind || 'text'}. First with <b>/</b> marks that show where to pause, then plain, the way it looks in the book.</td></tr>
     </table>
     <p>Please spend <b>10 to 15 minutes each night</b>. The plan on the next page tells you what to do. <b>It is okay if some words are hard.</b> A little struggle is how readers grow!</p>
     <h2>When your child gets stuck on a word</h2>
@@ -141,14 +141,16 @@ function renderAll(ST){
   s2.innerHTML = header(ST.l2.title, '★★') + `<div class="key"><span class="hw">said</span> Know it by heart. &nbsp;&nbsp; <b>Chunk it:</b> ${ST.l2.chunk.map(sep).join(' &nbsp; ')}</div><div class="pa"></div>` + tracker();
   layouts.push(passage(s2.querySelector('.pa'), ST.l2.paras, 'l2', true));
 
-  // ---------- 6-7. level 3, phrase-cued (two pages) ----------
+  // ---------- 6(-7). level 3, phrase-cued (one or two pages) ----------
   const cut = ST.l3.pageBreak;
   const s3a = sheet('l3c');
   s3a.innerHTML = header(ST.l3.title, '★★★') + `<div class="key">Read each chunk smoothly. <b>/</b> = take a short pause. &nbsp; <b>//</b> = stop at the end of a sentence.</div><div class="pa"></div>`;
   passage(s3a.querySelector('.pa'), ST.l3.paras.slice(0, cut), 'cued', false);
-  const s3b = sheet('l3c');
-  s3b.innerHTML = header(ST.l3.title + ' <span class="pg">p. 2</span>', '★★★') + `<div class="pa"></div>`;
-  passage(s3b.querySelector('.pa'), ST.l3.paras.slice(cut), 'cued', false);
+  if (cut) {  // a short text fits on one page: leave pageBreak out
+    const s3b = sheet('l3c');
+    s3b.innerHTML = header(ST.l3.title + ' <span class="pg">p. 2</span>', '★★★') + `<div class="pa"></div>`;
+    passage(s3b.querySelector('.pa'), ST.l3.paras.slice(cut), 'cued', false);
+  }
 
   // ---------- 8. level 3, clean ----------
   const s4 = sheet('l3');
