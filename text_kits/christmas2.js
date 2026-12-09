@@ -1,0 +1,110 @@
+// "Christmas Around the World" (week 2, the longer version about foods and traditions): data for the text-only fluency kit.
+// Level 3 is the original passage. " / " marks a short pause and " // " the end of a sentence (phrase-cued page only).
+const STORY = {
+  title: 'Christmas Around the World (Week 2)',
+
+  l1: {
+    title: 'Christmas Treats',
+    paras: [
+      'Kids all over the world have fun at Christmas. Lots of them get to eat yummy food!',
+      'In the United States, kids set out milk and a snack for Santa. Then the family has ham or turkey. Yum!',
+      'In France, a big log is lit on Christmas Eve. Then the family eats a cake that looks like a log!',
+      'In the Philippines, kids stay up all night. A big star is lit up. Pals and family come to eat pig, rice cakes, and fruit.',
+      'In Australia, it is hot! The family can sit in the sun at the beach and eat fish.',
+      'In Italy, kids sing songs for the people next door. Then the family eats fish. Kids get cake and a cup of hot chocolate!',
+      'What fun food do you like to eat on a holiday?',
+    ],
+    questions: [
+      'What do kids in the United States set out for Santa?',
+      'What is lit on Christmas Eve in France?',
+      'What do kids in the Philippines do all night?',
+      'Where can a family eat in Australia?',
+      'Which meal would you like to eat? Why?',
+    ],
+  },
+
+  l2: {
+    title: 'Christmas Around the World',
+    chunk: ['tra|di|tion', 'Phil|ip|pines', 'pa|rol', 'pan|et|to|ne', 'choc|o|late'],
+    paras: [
+      'Christmas is a holiday that people celebrate all over the world. Each country has its own special traditions.',
+      'In the United States and Canada, people hang stockings for Santa Claus to fill with treats. Kids leave out milk and cookies in case Santa gets hungry. On Christmas Day, many families eat turkey or ham, with pie for dessert.',
+      'In France, children put their shoes out for Pere Noel to fill with sweets. On Christmas Eve, families burn a yule log made of cherry wood. The Christmas feast may have turkey, goose, and lobster. For dessert, they eat a chocolate cake shaped like a log.',
+      'In the Philippines, people hang a parol. It is a star lantern made of bamboo and colored paper. Many people stay up all night on Christmas Eve! They make roasted pig, rice cakes, and fruit salad for the friends who stop by.',
+      'In Australia, it is summer at Christmas. Families gather on the beach and eat seafood, like fish, prawns, and lobster.',
+      'In Italy, children play pipes and sing songs for their neighbors. Then they get money to buy presents! On Christmas Eve, families eat fish but no meat. They have a fruity cake called panettone with hot chocolate.',
+    ],
+  },
+
+  l3: {
+    title: 'Christmas Around the World',
+    pageBreak: 3,
+    paras: [
+      'Even though Christmas is a holiday / that is celebrated all over the world, / people celebrate in different ways, / with unique traditions / in each country. //',
+      'In the United States and Canada, / people hang stockings on the chimney / for Santa Claus to fill with treats / on Christmas Eve. // Kids like to leave milk and cookies / out for Santa / in case he gets hungry / when he stops by / to fill the stockings / and leave presents under the tree. // A traditional Christmas Day meal / might include turkey or ham / with cranberry sauce, / and pies for dessert. //',
+      'In other countries, / like France, / children put their shoes out / for Pere Noel (Father Christmas) / to fill with sweets. // A yule log, / made out of cherry wood, / is brought in to the house / and usually burned / along with candles / all night long / on Christmas Eve. // A big feast is served on Christmas, / which may include turkey, / goose, / oysters, / and lobsters. // For dessert, / a chocolate sponge cake log / is usually eaten. //',
+      'In the Philippines, / one important tradition is the parol, / which is a bamboo pole / with a lighted star lantern on it. // Traditionally / it is made from bamboo strips / and colored paper. // Many people stay up all night / on Christmas Eve / until Christmas Day / celebrating! // Most households / have several dishes ready / such as roasted pig, / rice cakes, / and fruit salad / because family, / friends, / and neighbors / stop by to visit / all night long. //',
+      'In Australia, / it is summertime during Christmas, / so many friends and family / gather for celebrations / on the beach. // A common Christmas meal / is full of seafood: / fish, / prawns, / and lobsters. //',
+      'In Italy, / children walk around the neighborhood / playing shepherds pipes / and singing songs for their neighbors / and are given money / to buy presents! // It’s common on Christmas Eve / to eat many types of fish, / but no meat. // They enjoy a special cake / called panettone, / which is like a dry fruity sponge cake, / along with a cup of hot chocolate! //',
+    ],
+  },
+
+  questions: [
+    'What do kids in the United States and Canada leave out for Santa? Why?',
+    'What is a yule log? Tell how it is used in France.',
+    'What is a parol? Which words in the text help you know?',
+    'Why do families in the Philippines have lots of food ready on Christmas Eve?',
+    'Pick two countries. How are their Christmas meals the same? How are they different?',
+  ],
+
+  wordBox: [
+    ['unique', 'One of a kind. Not like any other.'],
+    ['cranberry sauce', 'A sweet red sauce made from small sour berries.'],
+    ['yule log', 'A big log burned in the fireplace at Christmas.'],
+    ['feast', 'A very big, special meal.'],
+    ['oysters', 'Sea animals with a hard shell that people eat.'],
+    ['parol', 'A star lantern on a bamboo pole, from the Philippines.'],
+    ['households', 'The families who live in each home.'],
+    ['prawns', 'Sea animals like big shrimp.'],
+    ['shepherds pipes', 'Small flutes, like the ones shepherds used to play.'],
+    ['panettone', 'A tall Italian cake with dried fruit in it.'],
+  ],
+
+  warm: {
+    steps: [
+      ['Short vowel<br>words',      ['ham', 'pig', 'log']],
+      ['More short<br>vowels',      ['fun', 'hot', 'cup', 'sun']],
+      ['Blends',                    ['stops', 'strips', 'prawns', 'fruit']],
+      ['Digraphs<br>sh • ch • ck',  ['fish', 'shoes', 'cherry', 'stockings']],
+      ['Endings',                   ['candles', 'roasted', 'lighted', 'households']],
+      ['Chunk it!',                 ['tur|key', 'lob|ster', 'des|sert', 'can|dles']],
+      ['Power<br>words',            ['tra|di|tion|al', 'cel|e|brat|ing', 'pan|et|to|ne']],
+    ],
+    phrases: [
+      ['milk', 'milk and cookies', 'leave milk and cookies', 'Kids like to leave', 'milk and cookies out.'],
+      ['night', 'all night', 'all night long', 'Many people stay up', 'all night long.'],
+      ['chocolate', 'hot chocolate', 'a cup of hot chocolate', 'They enjoy cake', 'with hot chocolate!'],
+    ],
+    tap: 'h-a-m → ham',
+    chunk: 'tur • key',
+  },
+
+  power: [
+    ['unique', 'u • nique', 'One of a kind. Not like any other.', '“…with unique traditions in each country.”'],
+    ['traditional', 'tra • di • tion • al', 'Done the same way for a long time.', '“A traditional Christmas Day meal…”'],
+    ['include', 'in • clude', 'To have something as one of the parts.', '“…might include turkey or ham…”'],
+    ['feast', 'feast', 'A very big, special meal.', '“A big feast is served on Christmas…”'],
+    ['dessert', 'des • sert', 'A sweet food eaten after a meal.', '“For dessert, a chocolate sponge cake log is usually eaten.”'],
+    ['important', 'im • por • tant', 'Matters a lot.', '“…one important tradition is the parol…”'],
+    ['several', 'sev • er • al', 'More than two, but not a lot.', '“Most households have several dishes ready…”'],
+    ['common', 'com • mon', 'Happens a lot. Many people do it.', '“A common Christmas meal is full of seafood…”'],
+  ],
+
+  home: {
+    intro: 'This week we are reading a longer version of <b>Christmas Around the World</b>. It tells about the special foods and traditions families enjoy in different countries.',
+    kind: 'text',
+    cvcEx: 'ham',
+    boxName: 'Holiday Words & Foods',
+    bonus: 'Read the plain ★★★ text like a chef on a cooking show! Then tell your grown-up which country’s meal you would most like to try.',
+  },
+};

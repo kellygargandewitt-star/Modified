@@ -4,7 +4,7 @@ const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const path = require('path'), fs = require('fs');
 const D = __dirname;
-const KITS = { little_league: 'Little_League_Champs', christmas: 'Christmas_Around_the_World' };
+const KITS = { little_league: 'Little_League_Champs', christmas: 'Christmas_Around_the_World', christmas2: 'Christmas_Around_the_World_Week_2' };
 const wanted = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(KITS);
 
 (async () => {
