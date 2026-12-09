@@ -105,6 +105,20 @@
   .pick b { font-size:13px; }
   .cq-end { border:3px solid #111; border-radius:10px; padding:10px 14px; font-size:18px; line-height:1.6; }
 
+  /* comic (★) */
+  .kw { font-weight:700; border-bottom:2px dotted #111; }
+  .comic .key { line-height:1.6; font-size:15px; padding:4px 10px; margin-bottom:8px; }
+  .cgrid { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .cp { position:relative; border:3px solid #111; border-radius:6px; overflow:hidden; display:flex; flex-direction:column; }
+  .cp svg { display:block; width:100%; height:auto; border-bottom:3px solid #111; }
+  .where { position:absolute; top:6px; left:6px; background:#fff; border:2px solid #111; border-radius:12px; padding:0 9px; font-size:15px; font-weight:700; }
+  .ccap { position:relative; flex:1; font-size:21px; line-height:1.55; padding:5px 34px 6px 10px; min-height:76px; display:flex; align-items:center; flex-wrap:wrap; column-gap:0; }
+  .ccap { display:block; }
+  .ccnt { position:absolute; right:6px; bottom:4px; font-size:13px; color:#555; }
+  .cp.talk { padding:8px 12px; justify-content:flex-start; }
+  .cp.talk h2 { margin:0 0 4px; }
+  .cp.talk li { font-size:16px; line-height:1.4; }
+
   /* log */
   table.log { width:100%; border-collapse:collapse; }
   .log th, .log td { border:2px solid #111; padding:6px; font-size:15px; text-align:center; height:44px; }
@@ -119,10 +133,13 @@
   .card .from { font-size:14px; font-style:italic; line-height:1.3; margin-top:6px; color:#333; }
   .card .mine { font-size:14px; margin-top:auto; }
 </style>
+<script src="../sam_the_spider/art.js"></script>
+<script src="../fluency_kits/people.js"></script>
 <script src="textkit.js"></script>
 </head>
 <body>
 <div id="book"></div>
+<script>if (STORY.art) document.write(`<script src="${STORY.art}"><\/script>`);</script>
 <script>renderAll(STORY);</script>
 </body>
 </html>

@@ -3,23 +3,32 @@
 const STORY = {
   title: 'Christmas Around the World (Week 2)',
 
+  // ★ is a black-and-white comic: 1-2 short decodable sentences a panel. Art is in art_christmas2.js.
+  art: 'art_christmas2.js',
   l1: {
-    title: 'Christmas Treats',
-    paras: [
-      'Kids all over the world have fun at Christmas. Lots of them get to eat yummy food!',
-      'In the United States, kids set out milk and a snack for Santa. Then the family has ham or turkey. Yum!',
-      'In France, a big log is lit on Christmas Eve. Then the family eats a cake that looks like a log!',
-      'In the Philippines, kids stay up all night. A big star is lit up. Pals and family come to eat pig, rice cakes, and fruit.',
-      'In Australia, it is hot! The family can sit in the sun at the beach and eat fish.',
-      'In Italy, kids sing songs for the people next door. Then the family eats fish. Kids get cake and a cup of hot chocolate!',
-      'What fun food do you like to eat on a holiday?',
-    ],
+    title: 'Christmas Fun',
+    comic: {
+      know: ['Christmas', 'Santa', 'France', 'Philippines', 'Australia', 'Italy', 'star', 'cake', 'chocolate'],
+      panels: [
+        ['intro',    '',            'It is Christmas! Kids have fun.'],
+        ['sock',     'U.S.',        'Sam has a red sock. Sam and Mom hang it up.'],
+        ['snack',    'U.S.',        'Sam sets out milk and a snack. It is for Santa!'],
+        ['yule',     'France',      'In France, a big log is lit. It is hot!'],
+        ['logcake',  'France',      'Then the kids get a log cake. Yum!'],
+        ['parol',    'Philippines', 'Kim and Dad hang a big star. It is lit up!'],
+        ['allnight', 'Philippines', 'Kim did not nap at all! The kids had fun.'],
+        ['sand',     'Australia',   'In Australia, it is hot. Ben and Mom sit in the sun.'],
+        ['swim',     'Australia',   'Ben can swim. Then Ben gets a fish dish!'],
+        ['sing',     'Italy',       'In Italy, Tom and Liv sing a song. The man is glad!'],
+        ['cocoa',    'Italy',       'Then Tom and Liv sip hot chocolate. Yum!'],
+      ],
+    },
     questions: [
-      'What do kids in the United States set out for Santa?',
-      'What is lit on Christmas Eve in France?',
-      'What do kids in the Philippines do all night?',
-      'Where can a family eat in Australia?',
-      'Which meal would you like to eat? Why?',
+      'What did Sam set out for Santa?',
+      'What is lit in France?',
+      'What did Kim and Dad hang up?',
+      'Why can Ben swim at Christmas?',
+      'What did Tom and Liv sip?',
     ],
   },
 

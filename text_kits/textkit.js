@@ -130,11 +130,34 @@ function renderAll(ST){
       <div><b>1</b>Tap the sounds.<br><i>${ST.warm.tap}</i></div><div><b>2</b>Find the vowel.<br><i>What sound?</i></div>
       <div><b>3</b>Chunk it.<br><i>${ST.warm.chunk}</i></div><div><b>4</b>Reread the<br>sentence.</div></div></div>`;
 
-  // ---------- 4. level 1 ----------
-  const s1 = sheet('l1');
-  s1.innerHTML = header(ST.l1.title, '★') + `<div class="key"><span class="cvc">sat</span> Sound it out. &nbsp;&nbsp; <span class="hw">said</span> Know it by heart.</div><div class="pa"></div>` + tracker() +
-    `<h2>Talk About It</h2><ol class="q">${ST.l1.questions.map(q => `<li>${q}</li>`).join('')}</ol>`;
-  layouts.push(passage(s1.querySelector('.pa'), ST.l1.paras, 'l1', true));
+  // ---------- 4. level 1: a passage, or (with l1.comic) a black-and-white comic, 6 panels a page ----------
+  if (ST.l1.comic) {
+    const cm = ST.l1.comic, know = new Set(cm.know.map(w => w.toLowerCase()));
+    let count = 0;
+    const cap = t => t.split(/\s+/).map(tok => {
+      count++;
+      const core = tok.replace(/^[“"‘(]+|[.,!?;:”"’)]+$/g, '');
+      return know.has(core.toLowerCase()) ? tok.replace(core, `<b class="kw">${core}</b>`) : mark(tok, 'l1');
+    }).join(' ');
+    const panel = ([scene, where, text], i) => `<div class="cp">${where ? `<div class="where">${where}</div>` : ''}<svg viewBox="0 10 312 156">${COMIC[scene]()}</svg><div class="ccap">${cap(text)}<span class="ccnt">${count}</span></div></div>`;
+    const per = cm.perPage || 6, pages = Math.ceil((cm.panels.length + 1) / per);
+    for (let pg = 0; pg < pages; pg++) {
+      const sh = sheet('l1 comic');
+      const list = cm.panels.slice(pg * per, (pg + 1) * per);
+      let html = list.map((p, j) => panel(p, pg * per + j)).join('');
+      const last = pg === pages - 1;
+      if (last) html += `<div class="cp talk"><h2>Talk About It</h2><ol class="q">${ST.l1.questions.map(q => `<li>${q}</li>`).join('')}</ol></div>`;
+      sh.innerHTML = header(ST.l1.title + (pg ? ' <span class="pg">p. 2</span>' : ''), '★') +
+        (pg ? '' : `<div class="key"><span class="cvc">sat</span> Sound it out. &nbsp; <span class="hw">said</span> Know it by heart. &nbsp; <b>Words to know first:</b> ${cm.know.map(w => `<b class="kw">${w}</b>`).join(' ')}</div>`) +
+        `<div class="cgrid">${html}</div>` + (last ? tracker() : '');
+    }
+    applyColoring('.comic svg');
+  } else {
+    const s1 = sheet('l1');
+    s1.innerHTML = header(ST.l1.title, '★') + `<div class="key"><span class="cvc">sat</span> Sound it out. &nbsp;&nbsp; <span class="hw">said</span> Know it by heart.</div><div class="pa"></div>` + tracker() +
+      `<h2>Talk About It</h2><ol class="q">${ST.l1.questions.map(q => `<li>${q}</li>`).join('')}</ol>`;
+    layouts.push(passage(s1.querySelector('.pa'), ST.l1.paras, 'l1', true));
+  }
 
   // ---------- 5. level 2 ----------
   const s2 = sheet('l2');
