@@ -80,6 +80,31 @@
   .words dt { font-weight:700; }
   .words dd { margin:0; }
 
+  .qs.many .qq { margin-top:8px; font-size:16.5px; }
+  .qs.many .lines div { height:26px; }
+  .qs.many .words { margin-top:8px; }
+
+  /* chunked questions */
+  .cq-steps { display:flex; justify-content:space-between; gap:6px; font-size:13.5px; margin-bottom:8px; white-space:nowrap; }
+  .cq-steps b { display:inline-block; width:22px; height:22px; border:2px solid #111; border-radius:50%; text-align:center; line-height:18px; font-size:13px; margin-right:3px; }
+  .cq { border:2.5px solid #111; border-radius:10px; padding:6px 12px 8px; margin-bottom:8px; }
+  .cq-top { display:flex; align-items:flex-start; gap:10px; }
+  .cq .num { flex:none; width:32px; height:32px; border-radius:50%; background:#111; color:#fff; text-align:center; line-height:32px; font-size:18px; }
+  .cq-q { flex:1; font-size:18.5px; line-height:1.6; font-weight:700; }
+  .ch { white-space:nowrap; }
+  .cq-q .cue { font-weight:700; }
+  .color { flex:none; font-size:12.5px; text-align:center; line-height:1.2; border:1.5px dashed #111; border-radius:6px; padding:3px 6px; }
+  .color b { font-size:15px; }
+  .cq-meta { display:flex; flex-wrap:wrap; gap:4px 18px; font-size:14.5px; margin:4px 0 2px 42px; }
+  .lk { border:2px solid #111; border-radius:12px; padding:0 7px; font-weight:700; }
+  .cq-body { margin-left:42px; }
+  .frame { flex:1; font-size:17.5px; line-height:2.2; }
+  .blank { display:inline-block; width:160px; border-bottom:2px solid #111; margin:0 4px; }
+  .pick { display:inline-flex; gap:8px; align-items:center; border:2px dashed #111; border-radius:8px; padding:2px 8px; font-size:15.5px; margin-top:2px; }
+  .pick div { padding:0 6px; border-left:1.5px solid #999; }
+  .pick b { font-size:13px; }
+  .cq-end { border:3px solid #111; border-radius:10px; padding:10px 14px; font-size:18px; line-height:1.6; }
+
   /* log */
   table.log { width:100%; border-collapse:collapse; }
   .log th, .log td { border:2px solid #111; padding:6px; font-size:15px; text-align:center; height:44px; }

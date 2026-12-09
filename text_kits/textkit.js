@@ -158,9 +158,26 @@ function renderAll(ST){
   layouts.push(passage(s4.querySelector('.pa'), ST.l3.paras.map(cleanText), 'clean', true));
 
   // ---------- 9. questions + word box ----------
-  sheet('qs').innerHTML = header('Think About the Text') + `<p>Answer in full sentences. Look back at the text to find proof!</p>` +
+  const qsh = sheet('qs' + (ST.questions.length > 5 ? ' many' : ''));
+  qsh.innerHTML = header('Think About the Text') + `<p>${ST.qIntro || 'Answer in full sentences. Look back at the text to find proof!'}</p>` +
     ST.questions.map((q, i) => `<div class="qq">${i+1}. ${q}</div><div class="lines"><div></div><div></div></div>`).join('') +
     `<div class="box words"><h3>${ST.home.boxName}</h3><dl>${ST.wordBox.map(([t, m]) => `<dt>${t}</dt><dd>${m}</dd>`).join('')}</dl></div>`;
+
+  // ---------- 9b. optional: the same questions in chunks, for students who need more support ----------
+  // Each question: chunked text (" / " between chunks), word help, words to look for, a sentence frame (____ = blank) and a pick box.
+  if (ST.chunkQs) {
+    const qMark = q => { const ch = q.split(' / '); return ch.map((c, k) => `<span class="ch">${c.split(/\s+/).map(t => mark(t, 'l1')).join(' ')}${k < ch.length - 1 ? ' <span class="cue">/</span>' : ''}</span>`).join(' '); };
+    const card = (c, n) => `<div class="cq"><div class="cq-top"><b class="num">${n}</b><div class="cq-q">${qMark(c.q)}</div><div class="color">Underline<br>in <b>${c.color}</b></div></div>
+      <div class="cq-meta">${c.help ? `<span><b>Word help:</b> ${c.help.map(([w, m]) => `<i>${w}</i> = ${m}`).join('; ')}</span>` : ''}${c.look ? `<span><b>Look for:</b> ${c.look.map(w => `<span class="lk">${w}</span>`).join(' ')}</span>` : ''}</div>
+      <div class="cq-body"><div class="frame">${c.frame.replace(/_{3,}/g, '<span class="blank"></span>')}</div>${c.pick ? `<div class="pick"><b>Pick one:</b>${c.pick.map(w => `<div>${w}</div>`).join('')}</div>` : ''}</div></div>`;
+    const steps = `<div class="cq-steps"><span><b>1</b> Read it in chunks.</span><span><b>2</b> Find the <span class="lk">Look for</span> words.</span><span><b>3</b> Underline your proof.</span><span><b>4</b> Fill in the blanks.</span></div>`;
+    const per = ST.chunkQsPerPage || 4;
+    for (let i = 0; i < ST.chunkQs.length; i += per) {
+      const sh = sheet('cqs');
+      sh.innerHTML = header('Answer It in Chunks' + (i ? ' <span class="pg">p. 2</span>' : ''), '★') + (i ? '' : steps) +
+        ST.chunkQs.slice(i, i + per).map((c, j) => card(c, i + j + 1)).join('') + (i + per >= ST.chunkQs.length && ST.chunkEnd ? `<div class="cq-end">${ST.chunkEnd}</div>` : '');
+    }
+  }
 
   // ---------- 10. log + graph ----------
   const face = m => `<svg viewBox="0 0 30 30" width="26" height="26" style="vertical-align:middle;margin:0 4px"><circle cx="15" cy="15" r="13" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="10.5" cy="12" r="1.8"/><circle cx="19.5" cy="12" r="1.8"/>${
