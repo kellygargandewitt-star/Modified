@@ -36,3 +36,10 @@ The 3-choice Modified paper test is made only if asked.
 - IEP goals:
   - Solve at least 5 computation problems (+, −, ×, ÷) with visual supports at 60% or better, across 3 consecutive probes.
   - The same goal for adding and subtracting with regrouping.
+
+## Module 5 lesson plan (from teacher)
+- Same as Module 4: Modified keeps every book problem and number; Simplified follows the class with more visuals.
+- Every Exit Ticket on the Simplified version is scaled down: 1 lesson problem + a 6-problem **Learning Check**:
+  **1 add with regrouping, 1 subtract with regrouping** (3-digit; two of each was too hard to do alone),
+  **2 multiplication, 2 division** (with arrays / equal-groups pictures). Score box "___ / 6 correct = ___%".
+- Tests/checks: Computer Helper (1st–4th order) + Simplified paper version (2 choices), with keys.
